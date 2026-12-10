@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cajubyte — Suporte de TI e Automação para pequenas empresas em Aracaju</title>
-<meta name="description" content="Suporte de TI, WhatsApp que atende e agenda sozinho, cobrança automática, backup e segurança para pequenas empresas em Aracaju/SE. Diagnóstico gratuito.">
+<meta name="description" content="Suporte de TI, WhatsApp que atende e agenda sozinho, backup e proteção contra golpes para pequenas empresas em Aracaju/SE. Diagnóstico gratuito.">
 <link rel="canonical" href="https://cajubyte.com.br/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#12263F">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://cajubyte.com.br/">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cajubyte — TI & Automação","url":"https://cajubyte.com.br/","logo":"https://cajubyte.com.br/logo.svg","image":"https://cajubyte.com.br/og.png","description":"Suporte de TI, automação de WhatsApp, cobrança automática, backup e segurança para pequenas empresas.","telephone":"+55-79-99682-6085","email":"contato@cajubyte.com.br","address":{"@type":"PostalAddress","addressLocality":"Aracaju","addressRegion":"SE","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Aracaju"},{"@type":"Country","name":"Brasil"}],"priceRange":"R$ 149 – R$ 990","founder":{"@type":"Person","name":"Odilon Luccas"},"sameAs":["https://www.instagram.com/cajubyte.ti/"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Cajubyte — TI & Automação","url":"https://cajubyte.com.br/","logo":"https://cajubyte.com.br/logo.svg","image":"https://cajubyte.com.br/og.png","description":"Suporte de TI, WhatsApp que atende sozinho, backup e segurança para pequenas empresas em Aracaju.","telephone":"+55-79-99682-6085","email":"contato@cajubyte.com.br","address":{"@type":"PostalAddress","addressLocality":"Aracaju","addressRegion":"SE","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Aracaju"},{"@type":"Country","name":"Brasil"}],"priceRange":"R$ 149 – R$ 990","founder":{"@type":"Person","name":"Odilon Luccas"},"sameAs":["https://www.instagram.com/cajubyte.ti/"]}
 </script>
 <style>
 :root{--n:#12263F;--n2:#1B3557;--o:#E8542F;--o2:#C9431F;--y:#F6B21A;--l:#FFF7EC;--t:#4A5A6E}
@@ -76,11 +76,52 @@ footer{padding:28px 0;text-align:center;font-size:.9rem;color:var(--t)}footer a{
 @media(max-width:860px){nav ul{display:none}}
 @media(max-width:700px){.about{grid-template-columns:1fr}.about img{max-width:320px}.btn.ghost{margin:12px 0 0}section{padding:60px 0}.wa span{display:none}.wa{padding:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== na prática ===== */
+.pratica{background:var(--l)}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin:0 0 70px}
+.demo:last-child{margin-bottom:0}
+.demo.inv .txt{order:2}
+.demo .lbl{color:var(--o);font-weight:800;letter-spacing:2px;font-size:.78rem;text-transform:uppercase}
+.demo h3{font-size:1.6rem;margin:4px 0 10px}
+.demo .preco{display:inline-block;background:var(--n);color:var(--y);font-weight:800;padding:8px 16px;border-radius:30px;margin:14px 0 6px}
+.ok{list-style:none;margin:12px 0}.ok li{padding-left:28px;position:relative;margin:8px 0}
+.ok li:before{content:"✓";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:#25A55F;color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.vis{display:flex;gap:14px;min-width:0;justify-content:center;flex-wrap:wrap}
+.cel{width:232px;border:9px solid #1B1F24;border-radius:34px;background:#EFE7DD;overflow:hidden;box-shadow:0 18px 40px #12263f33;font-size:.82rem;line-height:1.35}
+.cel .bar{background:#075E54;color:#fff;padding:10px 14px;font-weight:700;display:flex;gap:8px;align-items:center}
+.cel .bar i{width:26px;height:26px;border-radius:50%;background:#fff url(/favicon.svg) center/70% no-repeat}
+.cel .msgs{padding:10px;display:flex;flex-direction:column;gap:7px;min-height:300px}
+.b{max-width:85%;padding:7px 10px 4px;border-radius:10px;background:#fff;box-shadow:0 1px 1px #0002}
+.b.eu{align-self:flex-end;background:#DCF8C6}.b small{display:block;text-align:right;font-size:.66rem;color:#888}
+.tela{width:100%;max-width:480px;border-radius:14px;overflow:hidden;border:1px solid #D9DEE5;box-shadow:0 18px 40px #12263f26;background:#fff;font-size:.85rem}
+.tela .tb{background:#E9EDF2;padding:8px 12px;display:flex;gap:6px;align-items:center;color:var(--t);font-size:.75rem}
+.tela .tb s{width:10px;height:10px;border-radius:50%;background:#F26B5B}.tela .tb s:nth-child(2){background:#F6B21A}.tela .tb s:nth-child(3){background:#3DBE6B}
+.tela table{width:100%;border-collapse:collapse}.tela td,.tela th{padding:9px 12px;border-bottom:1px solid #EEF1F4;text-align:left}
+.tela th{font-size:.7rem;color:var(--t);text-transform:uppercase;letter-spacing:.5px}
+.pl{font-size:.72rem;padding:3px 9px;border-radius:20px;font-weight:700;white-space:nowrap}
+.pl.v{background:#DDF4E6;color:#17834A}.pl.a{background:#FFF0D1;color:#9A6400}.pl.r{background:#FDE2DC;color:#B5361A}
+.nota{font-size:.82rem;color:var(--t);margin-top:8px;text-align:center}
+.dia{background:#fff;border-radius:16px;padding:6px 18px;box-shadow:0 10px 30px #12263f14;width:100%;max-width:480px}
+.dia div{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid #EEF1F4}.dia div:last-child{border:0}
+.dia b{color:var(--o);min-width:48px}
+/* comparativo */
+.cmpw{overflow-x:auto;border-radius:16px;box-shadow:0 10px 30px #12263f14}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;min-width:620px}
+table.cmp th,table.cmp td{padding:13px 14px;border-bottom:1px solid #EEF1F4;text-align:center}
+table.cmp th{background:var(--n);color:#fff}table.cmp td:first-child,table.cmp th:first-child{text-align:left}
+table.cmp th.dest{background:var(--o)}table.cmp .s{color:#25A55F;font-weight:800;font-size:1.1rem}table.cmp .n{color:#C4CBD4}
+table.cmp tr.pr td{font-weight:800;background:var(--l)}
+.guia{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn.esc{background:var(--n)}.btn.esc:hover{background:var(--n2)}
+.demo>*{min-width:0}.tela{overflow-x:auto}.demo .preco{white-space:normal}
+@media(max-width:860px){.demo{grid-template-columns:1fr;gap:26px}.demo.inv .txt{order:0}}
+@media(max-width:520px){.tela{font-size:.74rem}.tela td,.tela th{padding:7px 6px}.cel{width:100%;max-width:290px}}
 </style></head><body>
 <a class="skip" href="#servicos">Pular para o conteúdo</a>
 <div class="top"><div class="wrap"><nav aria-label="Principal">
 <a class="logo" href="#" aria-label="Cajubyte — início"><img src="logo.svg" alt="Cajubyte TI &amp; Automação" width="160" height="52"></a>
-<ul><li><a href="#servicos">Serviços</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre</a></li><li><a href="/dicas/">Dicas</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+<ul><li><a href="#servicos">Serviços</a></li><li><a href="#pratica">Na prática</a></li><li><a href="#compare">Compare</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre</a></li><li><a href="/dicas/">Dicas</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
 <a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Fale comigo</a>
 </nav></div></div>
 
@@ -104,6 +145,48 @@ footer{padding:28px 0;text-align:center;font-size:.9rem;color:var(--t)}footer a{
 <div class="card"><div class="e" aria-hidden="true">🌙</div><h3>Plantão 24h</h3><p>Extra para a TI Tranquila: emergências remotas a qualquer hora, com resposta em até 2 h.</p><div class="price">+ R$ 200/mês</div><a class="more" href="/planos/plantao-24h/">Ver detalhes e exemplo →</a></div>
 </div></div></section>
 
+
+<section id="pratica" class="pratica"><div class="wrap"><h2>Veja os pacotes na prática</h2>
+<p class="sub">Exemplos de como fica o dia a dia da sua empresa. (Nomes e números ilustrativos.)</p>
+
+<div class="demo"><div class="txt"><div class="lbl">Pacote 1</div><h3>🖥️ TI Tranquila</h3>
+<p>Para escritórios, clínicas e lojas que dependem dos computadores. Você pede ajuda pelo WhatsApp e acompanha tudo até resolver.</p>
+<ul class="ok"><li><b>Suporte pelo WhatsApp</b> — cada pedido vira um chamado numerado.</li><li><b>Vigia em cada computador</b> — disco, antivírus, atualizações e programas suspeitos.</li><li><b>Acesso remoto</b> — a maioria dos problemas se resolve sem ninguém sair do lugar.</li><li><b>1 visita por mês</b> em Aracaju para manutenção preventiva.</li><li><b>Relatório mensal</b> e lista de equipamentos sempre atualizada.</li></ul>
+<div class="preco">R$ 290/mês até 5 PCs · + R$ 40 por PC extra</div><br><a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20do%20pacote%20TI%20Tranquila.">Quero esse pacote</a></div>
+<div class="vis"><div class="cel" role="img" aria-label="Exemplo de conversa no WhatsApp"><div class="bar"><i></i>Suporte Cajubyte</div><div class="msgs"><div class="b eu">Oi! A impressora da recepção parou 😩<small>09:12</small></div><div class="b">Olá, Clínica Bem Viver! 👋 Recebi seu pedido.<br><b>Chamado nº 1024</b> aberto.<small>09:12</small></div><div class="b">Odilon assumiu o chamado e vai acessar o computador agora 🔧<small>09:20</small></div><div class="b">✅ <b>Chamado 1024 resolvido</b><br>Driver reinstalado e fila de impressão limpa.<small>09:41</small></div></div></div><div style="width:100%"><div class="tela" role="img" aria-label="Exemplo do painel que vigia os computadores"><div class="tb"><s></s><s></s><s></s>&nbsp;Seus computadores · vigia Cajubyte</div><table>
+<tr><th>Computador</th><th>Disco</th><th>Antivírus</th><th>Situação</th></tr>
+<tr><td>RECEPCAO-01</td><td>48%</td><td>ativo</td><td><span class="pl v">tudo certo</span></td></tr>
+<tr><td>CONSULT-02</td><td>91%</td><td>ativo</td><td><span class="pl a">disco cheio</span></td></tr>
+<tr><td>FINANCEIRO</td><td>35%</td><td>desatualizado</td><td><span class="pl r">corrigindo</span></td></tr>
+<tr><td>DIRETORIA</td><td>52%</td><td>ativo</td><td><span class="pl v">tudo certo</span></td></tr></table></div><p class="nota">Quando algo sai do normal, eu sou avisado e corrijo — muitas vezes antes de você perceber.</p></div></div></div>
+
+<div class="demo inv"><div class="txt"><div class="lbl">Pacote 2</div><h3>💬 Atende Sozinho</h3>
+<p>Para quem demora a responder no WhatsApp e perde cliente por isso. O robô atende na hora, até de madrugada, e a recepção cuida só de quem precisa de uma pessoa.</p>
+<ul class="ok"><li><b>Responde na hora</b>, 24 h por dia, com menu de preços, horários e endereço.</li><li><b>Lembrete na véspera</b> com confirmação em um toque; libera a vaga quando o cliente desmarca.</li><li><b>“Falar com uma pessoa”</b>: fila organizada, o cliente sabe a posição dele.</li><li><b>Aviso para o dono</b> quando algo precisa de atenção.</li></ul>
+<div class="preco">R$ 990 de implantação + R$ 149/mês</div><br><a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20do%20pacote%20Atende%20Sozinho.">Quero esse pacote</a></div>
+<div class="vis"><div class="cel" role="img" aria-label="Exemplo de conversa no WhatsApp"><div class="bar"><i></i>Clínica Bem Viver</div><div class="msgs"><div class="b eu">Boa noite, quanto é a consulta?<small>21:47</small></div><div class="b">Olá! 😊 Sou o assistente da Clínica Bem Viver. Escolha:<br><b>1</b> Valores e convênios<br><b>2</b> Marcar horário<br><b>3</b> Endereço<br><b>4</b> Falar com uma pessoa<small>21:47</small></div><div class="b eu">1<small>21:48</small></div><div class="b">Consulta particular: <b>R$ 200</b>. Atendemos Unimed e Bradesco. Quer marcar? Responda <b>2</b> 📅<small>21:48</small></div></div></div><div class="cel" role="img" aria-label="Exemplo de conversa no WhatsApp"><div class="bar"><i></i>Clínica Bem Viver</div><div class="msgs"><div class="b">📅 <b>Lembrete de consulta</b><br>Maria, sua consulta é <b>amanhã, 14h</b>, com Dra. Ana.<br><br><b>1</b> Confirmo ✅<br><b>2</b> Preciso remarcar 🔄<br><b>3</b> Não vou poder ir ❌<small>10:00</small></div><div class="b eu">1<small>10:03</small></div><div class="b">Obrigado, Maria! Presença <b>confirmada</b>. Até amanhã 💚<small>10:03</small></div></div></div><div style="width:100%;display:flex;flex-direction:column;align-items:center"><div class="tela" role="img" aria-label="Exemplo da fila de atendimento da recepção"><div class="tb"><s></s><s></s><s></s>&nbsp;Fila de atendimento · recepção</div><table>
+<tr><th>#</th><th>Cliente</th><th>Esperando</th><th></th></tr>
+<tr><td>1</td><td>João (79) 9••••-1122</td><td>3 min</td><td><span class="pl v">atender</span></td></tr>
+<tr><td>2</td><td>Ana (79) 9••••-8740</td><td>1 min</td><td><span class="pl a">aguardando</span></td></tr></table></div><p class="nota">A recepção vê quem está esperando e atende na ordem certa.</p></div></div></div>
+
+<div class="demo"><div class="txt"><div class="lbl">Pacote 3 · recomendado</div><h3>⭐ Cajubyte Completo</h3>
+<p>Computadores em ordem <b>e</b> WhatsApp que atende sozinho, com um único responsável por tudo.</p>
+<ul class="ok"><li>Tudo do <b>TI Tranquila</b> + tudo do <b>Atende Sozinho</b>.</li><li>Se o WhatsApp do computador da recepção parar, quem resolve é a mesma pessoa.</li><li><b>Economia de R$ 49/mês</b> (R$ 588 por ano) em relação a contratar separado.</li></ul>
+<div class="preco">R$ 990 de implantação + R$ 390/mês</div><br><a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20do%20Cajubyte%20Completo.">Quero esse pacote</a></div>
+<div class="vis"><div class="dia"><div><b>06:30</b>Cliente pergunta o horário pelo WhatsApp. O robô responde na hora.</div><div><b>08:00</b>O vigia avisa que o disco de um computador está quase cheio — limpo pelo acesso remoto.</div><div><b>10:00</b>Os pacientes de amanhã recebem o lembrete e confirmam com um toque.</div><div><b>14:20</b>A impressora trava. A recepção manda mensagem, o chamado é aberto e resolvido.</div><div><b>21:40</b>Alguém pede para falar com uma pessoa: entra na fila e é atendido cedo, na ordem certa.</div></div></div></div>
+</div></section>
+
+<section id="compare"><div class="wrap"><h2>Compare os pacotes</h2>
+<p class="sub">Tudo o que está incluído, lado a lado. A mensalidade só começa depois que você aprovar a entrega.</p>
+<div class="cmpw"><table class="cmp">
+<tr><th>O que está incluído</th><th>TI Tranquila</th><th>Atende Sozinho</th><th class="dest">Completo</th></tr>
+<tr><td>Suporte pelo WhatsApp com chamado</td><td class="s">✓</td><td class="n">—</td><td class="s">✓</td></tr><tr><td>Vigia nos computadores</td><td class="s">✓</td><td class="n">—</td><td class="s">✓</td></tr><tr><td>Acesso remoto</td><td class="s">✓</td><td class="n">—</td><td class="s">✓</td></tr><tr><td>1 visita por mês em Aracaju</td><td class="s">✓</td><td class="n">—</td><td class="s">✓</td></tr><tr><td>Relatório mensal</td><td class="s">✓</td><td class="n">—</td><td class="s">✓</td></tr><tr><td>Robô que responde 24 h</td><td class="n">—</td><td class="s">✓</td><td class="s">✓</td></tr><tr><td>Lembrete e confirmação de horários</td><td class="n">—</td><td class="s">✓</td><td class="s">✓</td></tr><tr><td>Fila “falar com uma pessoa”</td><td class="n">—</td><td class="s">✓</td><td class="s">✓</td></tr><tr><td>Aviso para o dono</td><td class="n">—</td><td class="s">✓</td><td class="s">✓</td></tr>
+<tr class="pr"><td>Implantação</td><td>—</td><td>R$ 990</td><td>R$ 990</td></tr>
+<tr class="pr"><td>Mensalidade</td><td>R$ 290</td><td>R$ 149</td><td>R$ 390</td></tr>
+</table></div>
+<p class="nota" style="text-align:left">Extras: <b>Empresa Protegida</b> R$ 900 (serviço único) · <b>Plantão 24h</b> + R$ 200/mês · <b>visita extra</b> R$ 120/hora. Pagamento por Pix ou boleto; implantação à vista com 5% de desconto; plano anual com 10% de desconto.</p>
+<div class="guia"><a class="btn esc" href="/guia-de-pacotes-cajubyte.pdf" download>📄 Baixar o guia completo (PDF)</a><a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Agendar diagnóstico gratuito</a></div>
+</div></section>
 <section class="for"><div class="wrap"><h2>Feito para quem não tem tempo a perder</h2>
 <p class="sub">Pequenas empresas que não têm (nem precisam ter) um setor de TI.</p>
 <div class="chips">
