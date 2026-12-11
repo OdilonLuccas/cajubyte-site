@@ -18,7 +18,7 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Cajubyte — TI & Automação","url":"https://cajubyte.com.br/","logo":"https://cajubyte.com.br/logo.svg","image":"https://cajubyte.com.br/og.png","description":"Suporte de TI, WhatsApp que atende sozinho, backup e segurança para pequenas empresas em Aracaju.","telephone":"+55-79-99682-6085","email":"contato@cajubyte.com.br","address":{"@type":"PostalAddress","addressLocality":"Aracaju","addressRegion":"SE","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Aracaju"},{"@type":"Country","name":"Brasil"}],"priceRange":"R$ 149 – R$ 990","founder":{"@type":"Person","name":"Odilon Luccas"},"sameAs":["https://www.instagram.com/cajubyte.ti/"]}
 </script>
 <style>
-:root{--n:#12263F;--n2:#1B3557;--o:#E8542F;--o2:#C9431F;--y:#F6B21A;--l:#FFF7EC;--t:#4A5A6E}
+:root{--n:#12263F;--n2:#1B3557;--n3:#0B1A2E;--o:#E8542F;--o2:#C9431F;--ob:#D4441C;--y:#F6B21A;--l:#FFF7EC;--c:#F1F5FA;--t:#4A5A6E}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font-family:'Noto Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--n);line-height:1.6;background:#fff}
@@ -26,18 +26,18 @@ a{color:inherit}img{max-width:100%;display:block}
 .wrap{max-width:1100px;margin:auto;padding:0 24px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:var(--n);padding:8px 14px;border-radius:8px;z-index:99}
 :focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:6px}
-.btn{display:inline-block;background:var(--o);color:#fff;font-weight:800;padding:14px 28px;border-radius:40px;text-decoration:none;transition:background .2s,transform .2s}
-.btn:hover{background:var(--o2);transform:translateY(-2px)}
-.btn.ghost{background:transparent;border:2px solid #fff6;margin-left:10px}.btn.ghost:hover{background:#fff1}
+.btn{display:inline-block;background:var(--ob);box-shadow:0 6px 18px #d4441c40;color:#fff;font-weight:800;padding:14px 28px;border-radius:40px;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:#B83A17;transform:translateY(-2px)}
+.btn.ghost{background:transparent;box-shadow:none;border:2px solid #fff6;margin-left:10px}.btn.ghost:hover{background:#fff1}
 /* topo */
-.top{position:sticky;top:0;z-index:50;background:var(--n);color:#fff;box-shadow:0 2px 14px #0003}
+.top{position:sticky;top:0;z-index:50;background:#12263Ff2;backdrop-filter:blur(8px);color:#fff;box-shadow:0 2px 14px #0003}
 nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:20px}
 nav .logo img{height:52px;width:auto}
 nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:.95rem}
 nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1;color:var(--y)}
 nav .btn{padding:10px 20px;font-size:.95rem}
-header.hero{background:linear-gradient(135deg,var(--n) 0%,var(--n2) 100%);color:#fff;position:relative;overflow:hidden}
-header.hero:after{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:#ffffff0a}
+header.hero{background:radial-gradient(900px 500px at 85% 10%,#E8542F2e,transparent 60%),radial-gradient(700px 420px at 0% 100%,#F6B21A1f,transparent 60%),linear-gradient(160deg,var(--n3) 0%,var(--n) 45%,var(--n2) 100%);color:#fff;position:relative;overflow:hidden}
+header.hero:after{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;border:60px solid #ffffff08}
 .hero .wrap{padding-top:70px;padding-bottom:90px;position:relative;z-index:1}
 .tag{display:inline-block;background:#ffffff14;border:1px solid #ffffff26;padding:6px 14px;border-radius:30px;font-size:.85rem;font-weight:600;margin-bottom:22px}
 .hero h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.1;font-weight:800;max-width:780px}.hero h1 span{color:var(--y)}
@@ -48,36 +48,46 @@ header.hero:after{content:"";position:absolute;right:-160px;top:-120px;width:520
 section{padding:80px 0}h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.2;margin-bottom:12px}
 .sub{color:var(--t);margin-bottom:36px;max-width:680px;font-size:1.08rem}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
-.card{background:var(--l);border-radius:20px;padding:28px;border-top:6px solid var(--o);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card{background:#fff;border:1px solid #E7ECF3;box-shadow:0 4px 16px #12263f0d;border-radius:20px;padding:28px;border-top:6px solid var(--o);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #12263F1a}
 .card .e{font-size:2.2rem;line-height:1}.card h3{font-size:1.2rem;margin:12px 0 6px}.card p{color:var(--t);flex:1}
 .price{margin-top:14px;font-weight:800;color:var(--o2);font-size:1.05rem}
 .card{position:relative}.card .more:after{content:"";position:absolute;inset:0;border-radius:20px}.card .more{margin-top:12px;font-weight:700;font-size:.95rem;text-decoration:none;color:var(--n)}.card .more:hover{color:var(--o2)}
 .card.pop{border-top-color:var(--y);position:relative}.card.pop:before{content:"Mais procurado";position:absolute;top:-14px;right:20px;background:var(--y);color:var(--n);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px}
-.for{background:var(--n);color:#fff}.for .sub{color:#c9d3e0}
+.for{background:linear-gradient(160deg,var(--n) 0%,var(--n2) 100%);color:#fff}.for .sub{color:#c9d3e0}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .chip{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:16px;padding:20px}.chip b{display:block;font-size:1.05rem;margin-bottom:4px}.chip span{color:#c9d3e0;font-size:.95rem}
-.how{background:var(--l)}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
-.step{background:#fff;border-radius:20px;padding:26px}.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--o);color:#fff;font-weight:800;margin-bottom:12px}
+.how{background:var(--c)}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
+.step{background:#fff;border-radius:20px;padding:26px;box-shadow:0 4px 16px #12263f0d}.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--o);color:#fff;font-weight:800;margin-bottom:12px}
 .step b{display:block;margin-bottom:4px}.step{color:var(--t)}.step b{color:var(--n)}
 .about{display:grid;grid-template-columns:1fr 1.7fr;gap:48px;align-items:center}
 .about img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;box-shadow:0 16px 40px #12263F26}
 .about p{color:var(--t);margin-bottom:14px}
-.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.creds span{background:var(--l);border-radius:20px;padding:6px 14px;font-size:.88rem;font-weight:600}
-.x61{background:var(--l)}.x61 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:26px}
-.x61 .it{background:#fff;border-radius:18px;padding:22px}.x61 .it b{display:block;margin:6px 0 4px}.x61 .it span{color:var(--t)}
-.x61 .vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:18px}
-.x61 .vs b{display:block;margin-bottom:4px}.x61 .vs div{background:#fff;border-radius:18px;padding:22px;border-top:6px solid #8a94a3}.x61 .vs div.bom{border-top-color:var(--o)}
-.x61 .vs strong{display:block;font-size:1.3rem;margin-top:8px;color:#5d6878}.x61 .vs .bom strong{color:var(--o2)}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.creds span{background:var(--c);color:var(--n2);border-radius:20px;padding:6px 14px;font-size:.88rem;font-weight:600}
+.x61{background:linear-gradient(180deg,var(--c) 0%,#fff 100%);border-top:1px solid #E3E9F1}
+.x61 .kick{display:inline-block;background:#FDE7DF;color:#A8381A;font-weight:800;font-size:.85rem;padding:6px 14px;border-radius:30px;margin-bottom:14px}
+.x61 h2 em{font-style:normal;color:var(--ob)}
+.x61 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:30px}
+.x61 .it{background:#fff;border-radius:18px;padding:22px;border:1px solid #E3E9F1;box-shadow:0 4px 16px #12263f0d}
+.x61 .it i{font-style:normal;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#FFF0E3;font-size:1.5rem}
+.x61 .it:nth-child(2) i{background:#E8F1FF}.x61 .it:nth-child(3) i{background:#FFF6D9}.x61 .it:nth-child(4) i{background:#E6F6EE}
+.x61 .it b{display:block;margin:12px 0 4px}.x61 .it span{color:var(--t)}
+.x61 .vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:22px;align-items:stretch}
+.x61 .vs>div{border-radius:20px;padding:26px;position:relative}
+.x61 .vs .ruim{background:#fff;border:2px dashed #C9D2DE;color:var(--t)}
+.x61 .vs .bom{background:linear-gradient(150deg,var(--n) 0%,var(--n2) 100%);color:#D7E0EC;box-shadow:0 14px 34px #12263f33}
+.x61 .vs .bom:before{content:"Mais em conta";position:absolute;top:-13px;right:22px;background:var(--y);color:var(--n);font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:20px}
+.x61 .vs b{display:block;margin-bottom:4px;color:var(--n);font-size:1.05rem}.x61 .vs .bom b{color:#fff}
+.x61 .vs strong{display:block;font-size:1.5rem;margin-top:12px;color:#7A8594}.x61 .vs .bom strong{color:var(--y)}
 .x61 .midia{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:8px 0 22px;align-items:start}
-.x61 .midia video,.x61 .midia img{width:100%;height:auto;border-radius:18px;display:block;background:var(--n);box-shadow:0 6px 20px #12263f22}
-.x61 .midia figcaption{font-size:.88rem;color:var(--t);margin-top:6px;text-align:center}
+.x61 .midia video,.x61 .midia img{width:100%;height:auto;border-radius:18px;display:block;background:var(--n);box-shadow:0 10px 28px #12263f26}
+.x61 .midia figcaption{font-size:.88rem;color:var(--t);margin-top:8px;text-align:center}
 .x61 .nota{color:var(--t);font-size:.95rem;margin-bottom:22px}
-.faq{background:var(--l)}.faq details{background:#fff;border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq{background:var(--c)}.faq details{background:#fff;border-radius:16px;padding:18px 22px;margin-bottom:12px}
 .faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:1.4rem;line-height:1;color:var(--o)}
 .faq details[open] summary:after{content:"–"}.faq details p{color:var(--t);margin-top:10px}
-.cta{background:linear-gradient(135deg,var(--n) 0%,var(--n2) 100%);color:#fff;text-align:center}.cta p{margin:10px auto 30px;opacity:.9;max-width:560px}
+.cta{background:radial-gradient(700px 400px at 50% 0%,#E8542F33,transparent 65%),linear-gradient(160deg,var(--n3) 0%,var(--n) 60%,var(--n2) 100%);color:#fff;text-align:center}.cta p{margin:10px auto 30px;opacity:.9;max-width:560px}
 .contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:26px}.contacts a{font-weight:700;text-decoration:none;opacity:.9}.contacts a:hover{color:var(--y)}
 footer{padding:28px 0;text-align:center;font-size:.9rem;color:var(--t)}footer a{text-decoration:none;font-weight:600}
 .wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;border-radius:50px;padding:13px 20px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px #0003;transition:transform .2s}
@@ -143,17 +153,17 @@ table.cmp tr.pr td{font-weight:800;background:var(--l)}
 </div></header>
 
 <main>
-<section id="escala-6x1" class="x61"><div class="wrap"><h2>Fim da escala 6x1: por que contratar mais gente se dá para automatizar?</h2>
+<section id="escala-6x1" class="x61"><div class="wrap"><span class="kick">📢 Fim da escala 6x1 · vale a partir de 16/12</span><h2>Por que contratar mais gente <em>se dá para automatizar?</em></h2>
 <p class="sub">Com o fim da 6x1, a regra passa a ser <b>2 folgas por semana</b> para quem trabalha com carteira assinada. Sua equipe merece o descanso — e sua empresa não precisa parar de atender por isso. Antes de contratar alguém só para cobrir as folgas, veja o que pode funcionar sozinho.</p>
 <div class="grid">
-<div class="it">💬<b>O WhatsApp responde na folga</b><span>Tira dúvidas, passa preços e horários no sábado, no domingo e à noite.</span></div>
-<div class="it">📅<b>A agenda se marca e se confirma</b><span>O cliente escolhe o horário e recebe a confirmação na véspera, sem ninguém no telefone.</span></div>
-<div class="it">🙋<b>Gente só quando precisa</b><span>Quem quer falar com uma pessoa entra numa fila organizada para o próximo dia de trabalho.</span></div>
-<div class="it">🖥️<b>Menos tempo perdido</b><span>Computadores vigiados e suporte rápido: o tempo da equipe rende mais nos dias trabalhados.</span></div>
+<div class="it"><i aria-hidden="true">💬</i><b>O WhatsApp responde na folga</b><span>Tira dúvidas, passa preços e horários no sábado, no domingo e à noite.</span></div>
+<div class="it"><i aria-hidden="true">📅</i><b>A agenda se marca e se confirma</b><span>O cliente escolhe o horário e recebe a confirmação na véspera, sem ninguém no telefone.</span></div>
+<div class="it"><i aria-hidden="true">🙋</i><b>Gente só quando precisa</b><span>Quem quer falar com uma pessoa entra numa fila organizada para o próximo dia de trabalho.</span></div>
+<div class="it"><i aria-hidden="true">🖥️</i><b>Menos tempo perdido</b><span>Computadores vigiados e suporte rápido: o tempo da equipe rende mais nos dias trabalhados.</span></div>
 </div>
 <div class="vs">
-<div>👤 <b>Contratar mais uma pessoa para cobrir folgas</b><span style="color:var(--t)">salário, encargos, férias e 13º — e ela também folga 2 dias.</span><strong>mais de R$ 2.000/mês</strong></div>
-<div class="bom">🤖 <b>Atende Sozinho (robô no WhatsApp)</b><span style="color:var(--t)">responde 24 h, 7 dias, e passa para a sua equipe quando precisa.</span><strong>R$ 990 + R$ 149/mês</strong></div>
+<div class="ruim">👤 <b>Contratar mais uma pessoa para cobrir folgas</b><span>salário, encargos, férias e 13º — e ela também folga 2 dias.</span><strong>mais de R$ 2.000/mês</strong></div>
+<div class="bom">🤖 <b>Atende Sozinho (robô no WhatsApp)</b><span>responde 24 h, 7 dias, e passa para a sua equipe quando precisa.</span><strong>R$ 990 + R$ 149/mês</strong></div>
 </div>
 <div class="midia">
 <figure><video controls playsinline preload="none" poster="/campanha-6x1/video-6x1-capa.jpg" width="1080" height="1920"><source src="/campanha-6x1/video-6x1.mp4" type="video/mp4">Seu navegador não toca vídeo. <a href="/campanha-6x1/video-6x1.mp4">Baixe aqui</a>.</video><figcaption>▶️ Vídeo de 30 s (com som)</figcaption></figure>
