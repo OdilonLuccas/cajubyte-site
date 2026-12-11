@@ -33,7 +33,7 @@ a{color:inherit}img{max-width:100%;display:block}
 .top{position:sticky;top:0;z-index:50;background:#12263Ff2;backdrop-filter:blur(8px);color:#fff;box-shadow:0 2px 14px #0003}
 nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:20px}
 nav .logo img{height:52px;width:auto}
-nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:.95rem}
+nav ul{display:flex;gap:22px;white-space:nowrap;list-style:none;font-weight:600;font-size:.95rem}
 nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1;color:var(--y)}
 nav .btn{padding:10px 20px;font-size:.95rem}
 header.hero{background:radial-gradient(900px 500px at 85% 10%,#E8542F2e,transparent 60%),radial-gradient(700px 420px at 0% 100%,#F6B21A1f,transparent 60%),linear-gradient(160deg,var(--n3) 0%,var(--n) 45%,var(--n2) 100%);color:#fff;position:relative;overflow:hidden}
@@ -96,6 +96,33 @@ footer{padding:28px 0;text-align:center;font-size:.9rem;color:var(--t)}footer a{
 @media(max-width:700px){.about{grid-template-columns:1fr}.about img{max-width:320px}.btn.ghost{margin:12px 0 0}section{padding:60px 0}.wa span{display:none}.wa{padding:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
+/* ===== monte seu pacote no topo ===== */
+.hero .wrap.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:70px}
+.hg h1{font-size:clamp(2rem,4.2vw,3.1rem)}
+.mk{background:#fff;color:var(--n);border-radius:26px;padding:24px;box-shadow:0 30px 70px #0007,0 0 0 6px #ffffff14;position:relative}
+.mk:before{content:"⚡ Preço na hora";position:absolute;top:-14px;left:24px;background:var(--y);color:var(--n);font-weight:800;font-size:.78rem;padding:5px 12px;border-radius:20px;box-shadow:0 4px 12px #0003}
+.mk h2{font-size:1.35rem;margin:6px 0 2px}.mk .lead{color:var(--t);font-size:.92rem;margin-bottom:14px}
+.tl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tl label{position:relative;display:flex;gap:10px;align-items:center;border:2px solid #E3E9F1;border-radius:16px;padding:11px 12px;cursor:pointer;transition:border-color .15s,background .15s,transform .15s;background:#fff}
+.tl label:hover{border-color:#F3A88F;transform:translateY(-2px)}
+.tl input{position:absolute;opacity:0;pointer-events:none}
+.tl i{font-style:normal;font-size:1.5rem;width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;background:var(--c)}
+.tl b{display:block;font-size:.92rem;line-height:1.2}.tl small{color:var(--t);font-size:.78rem;line-height:1.25;display:block}
+.tl label:has(input:checked){border-color:var(--o);background:linear-gradient(150deg,#FFF3EC,#FFE6DB)}
+.tl label:has(input:checked) i{background:var(--o);filter:saturate(1.1)}
+.tl label:has(input:checked):after{content:"✓";position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;background:var(--o);color:#fff;font-weight:900;font-size:.8rem;display:grid;place-items:center;box-shadow:0 2px 6px #0003}
+.tl label:has(input:focus-visible){outline:3px solid var(--y);outline-offset:2px}
+.tot2{margin-top:14px;background:linear-gradient(150deg,var(--n),var(--n2));color:#fff;border-radius:18px;padding:14px 18px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tot2 span{font-size:.78rem;opacity:.8;display:block}.tot2 b{font-size:1.35rem;color:var(--y);line-height:1.2}
+.tot2 .msg{grid-column:1/-1;font-size:.85rem;color:#D7E0EC;min-height:1.2em}
+.mk .btn{display:block;width:100%;text-align:center;margin-top:12px;font-size:1.05rem}
+.mk .btn.pulse{animation:pulse 1.8s ease-out 1}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #D4441Caa}100%{box-shadow:0 0 0 16px #D4441C00}}
+.mk .det{display:block;text-align:center;margin-top:10px;font-size:.88rem;font-weight:700;color:var(--n2)}
+@media(max-width:960px){.hero .wrap.hg{grid-template-columns:1fr;gap:0;padding-top:34px}.hg>div:first-child{display:contents}
+.hg .tag{order:0}.hg h1{order:1}.hg .mk{order:2;margin:30px 0 8px}.hg h1+p{order:3}.hg .wrap>div>.btn,.hg>div>.btn{order:4;justify-self:start}.hg .trust{order:5}}
+@media(max-width:520px){.mk{padding:20px 16px}.tl label{flex-direction:column;align-items:flex-start;gap:6px;padding:10px}.tl i{width:36px;height:36px;font-size:1.25rem}.tl small{font-size:.74rem}}
+@media(prefers-reduced-motion:reduce){.mk .btn.pulse{animation:none}}
 /* ===== na prática ===== */
 .pratica{background:var(--l)}
 .demo{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin:0 0 70px}
@@ -140,16 +167,30 @@ table.cmp tr.pr td{font-weight:800;background:var(--l)}
 <a class="skip" href="#servicos">Pular para o conteúdo</a>
 <div class="top"><div class="wrap"><nav aria-label="Principal">
 <a class="logo" href="#" aria-label="Cajubyte — início"><img src="logo.svg" alt="Cajubyte TI &amp; Automação" width="160" height="52"></a>
-<ul><li><a href="#escala-6x1" style="white-space:nowrap">6x1</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#pratica">Na prática</a></li><li><a href="#compare">Compare</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre</a></li><li><a href="/dicas/">Dicas</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+<ul><li><a href="#monte">Monte seu pacote</a></li><li><a href="#escala-6x1">Fim da 6x1</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sobre">Sobre</a></li><li><a href="/dicas/">Dicas</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
 <a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Fale comigo</a>
 </nav></div></div>
 
-<header class="hero"><div class="wrap">
+<header class="hero"><div class="wrap hg"><div>
 <div class="tag">📍 Aracaju/SE · atendimento remoto para todo o Brasil</div>
 <h1>Você cuida do negócio.<br><span>A tecnologia cuida do resto.</span></h1>
-<p>Suporte de TI, WhatsApp que atende e agenda sozinho, cobrança automática, backup e segurança para pequenas empresas — com preço fechado e atendimento direto com quem resolve.</p>
-<a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Quero meu diagnóstico gratuito</a><a class="btn ghost" href="/monte-seu-pacote/">Monte seu pacote</a>
+<p>Suporte de TI, WhatsApp que atende e agenda sozinho, sites, backup e segurança para pequenas empresas — com preço fechado e atendimento direto com quem resolve.</p>
+<a class="btn" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20diagn%C3%B3stico%20gratuito.">Quero meu diagnóstico gratuito</a>
 <div class="trust"><span>Diagnóstico grátis</span><span>Sem letra miúda</span><span>Preço fechado antes de começar</span><span>Atendimento direto com o especialista</span></div>
+</div>
+<div class="mk" id="monte"><h2>🧩 Monte seu pacote</h2><p class="lead">Toque no que sua empresa precisa e veja o valor na hora.</p>
+<form class="tl" id="mk" onsubmit="return false" aria-label="Escolha os serviços">
+<label><input type="checkbox" value="ti"><i aria-hidden="true">🖥️</i><span><b>Suporte de TI</b><small>R$ 290/mês · até 5 PCs</small></span></label>
+<label><input type="checkbox" value="atende"><i aria-hidden="true">💬</i><span><b>WhatsApp que atende</b><small>R$ 990 + R$ 149/mês</small></span></label>
+<label><input type="checkbox" value="prot"><i aria-hidden="true">🔒</i><span><b>Segurança e backup</b><small>R$ 900 (uma vez)</small></span></label>
+<label><input type="checkbox" value="plantao"><i aria-hidden="true">🌙</i><span><b>Plantão 24h</b><small>+ R$ 200/mês</small></span></label>
+<label><input type="checkbox" value="site"><i aria-hidden="true">🌐</i><span><b>Site</b><small>a partir de R$ 690 + R$ 49/mês</small></span></label>
+<label><input type="checkbox" value="app"><i aria-hidden="true">📲</i><span><b>Aplicativo</b><small>a partir de R$ 2.500 + R$ 149/mês</small></span></label>
+</form>
+<div class="tot2" aria-live="polite"><div><span>Implantação</span><b id="mk-i">R$ 0</b></div><div><span>Por mês</span><b id="mk-m">R$ 0</b></div><div class="msg" id="mk-x">Marque pelo menos uma opção. 👆</div></div>
+<a class="btn" id="mk-wa" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cajubyte%20e%20quero%20montar%20um%20pacote%20para%20minha%20empresa." target="_blank" rel="noopener">Enviar meu pacote no WhatsApp</a>
+<a class="det" id="mk-det" href="/monte-seu-pacote/">Ajustar detalhes (nº de PCs, extras do site) →</a>
+</div>
 </div></header>
 
 <main>
@@ -278,4 +319,27 @@ table.cmp tr.pr td{font-weight:800;background:var(--l)}
 <footer><div class="wrap">© 2026 Cajubyte — TI &amp; Automação · Aracaju/SE · <a href="/dicas/">Dicas</a> · <a href="https://www.instagram.com/cajubyte.ti/" rel="noopener" target="_blank">@cajubyte.ti</a> · <a href="mailto:contato@cajubyte.com.br">contato@cajubyte.com.br</a></div></footer>
 
 <a class="wa" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cajubyte." aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.69-1.44 1.32-1.98 1.37-.51.05-1 .24-3.36-.7-2.84-1.12-4.64-4.03-4.78-4.22-.14-.19-1.14-1.52-1.14-2.9s.72-2.06.98-2.34c.25-.28.56-.35.74-.35h.53c.17 0 .4-.06.63.48.24.56.8 1.95.87 2.09.07.14.12.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.93 1.07.95 1.97 1.24 2.25 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.37-.23.63-.14.25.09 1.62.76 1.9.9.28.14.46.21.53.33.07.12.07.69-.18 1.38z"/></svg><span>WhatsApp</span></a>
+<script>
+(()=>{const f=document.getElementById("mk");if(!f)return;const $=id=>document.getElementById(id),brl=v=>"R$ "+Math.round(v).toLocaleString("pt-BR");
+const N={ti:"Suporte de TI (TI Tranquila)",atende:"WhatsApp que atende sozinho (Atende Sozinho)",prot:"Segurança e backup (Empresa Protegida)",plantao:"Plantão 24h",site:"Site (a partir da Página Única)",app:"Aplicativo sob medida (a partir do App Simples)"};
+let antes=0;
+function calc(){const m=[...f.querySelectorAll("input:checked")].map(x=>x.value);
+ if(m.includes("plantao")&&!m.includes("ti")){f.querySelector('[value=ti]').checked=true;m.push("ti")}
+ let i=0,me=0,ap=false,it=[],x="";const ti=m.includes("ti"),at=m.includes("atende");
+ if(ti&&at){i+=990;me+=390;it.push("Cajubyte Completo (Suporte de TI + WhatsApp que atende)");x="🎉 Virou o pacote Completo: economia de R$ 49 por mês."}
+ else{if(ti){me+=290;it.push(N.ti)}if(at){i+=990;me+=149;it.push(N.atende)}}
+ if(m.includes("plantao")){me+=200;it.push(N.plantao)}
+ if(m.includes("prot")){i+=900;it.push(N.prot)}
+ if(m.includes("site")){i+=690;me+=49;ap=true;it.push(N.site)}
+ if(m.includes("app")){i+=2500;me+=149;ap=true;it.push(N.app)}
+ const pre=ap?"a partir de ":"";
+ $("mk-i").textContent=(ap&&i?"desde ":"")+brl(i);$("mk-m").textContent=(ap&&me?"desde ":"")+brl(me);
+ $("mk-x").textContent=it.length?(x||"Valores estimados. O preço final é fechado na conversa."):"Marque pelo menos uma opção. 👆";
+ const t=it.length?["Olá! Vim pelo site da Cajubyte e montei este pacote:","",...it.map(a=>"• "+a),"",`Estimativa: ${pre}${brl(i)} de implantação + ${brl(me)}/mês`,"","Podemos conversar?"].join("\n"):"Olá! Vim pelo site da Cajubyte e quero montar um pacote para minha empresa.";
+ $("mk-wa").href="https://wa.me/5579996826085?text="+encodeURIComponent(t);
+ const q=new URLSearchParams(),mc=m.filter(v=>["ti","atende","prot","plantao"].includes(v));if(mc.length)q.set("marcar",mc.join(","));if(m.includes("site"))q.set("site","unica");if(m.includes("app"))q.set("app","simples");
+ $("mk-det").href="/monte-seu-pacote/"+(q.toString()?"?"+q:"");
+ if(it.length>antes){$("mk-wa").classList.remove("pulse");void $("mk-wa").offsetWidth;$("mk-wa").classList.add("pulse")}antes=it.length}
+f.addEventListener("change",calc);calc()})();
+</script>
 </body></html>
