@@ -118,7 +118,7 @@ footer{padding:28px 0;text-align:center;font-size:.9rem;color:var(--t)}footer a{
 .mk .btn{display:block;width:100%;text-align:center;margin-top:12px;font-size:1.05rem}
 .mk .btn.pulse{animation:pulse 1.8s ease-out 1}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #D4441Caa}100%{box-shadow:0 0 0 16px #D4441C00}}
-.mk .det{display:block;text-align:center;margin-top:10px;font-size:.88rem;font-weight:700;color:var(--n2)}
+.mk .det{display:block;text-align:center;margin-top:10px;font-size:.84rem;color:var(--t)}
 @media(max-width:960px){.hero .wrap.hg{grid-template-columns:1fr;gap:0;padding-top:34px}.hg>div:first-child{display:contents}
 .hg .tag{order:0}.hg h1{order:1}.hg .mk{order:2;margin:30px 0 8px}.hg h1+p{order:3}.hg .wrap>div>.btn,.hg>div>.btn{order:4;justify-self:start}.hg .trust{order:5}}
 @media(max-width:520px){.mk{padding:20px 16px}.tl label{flex-direction:column;align-items:flex-start;gap:6px;padding:10px}.tl i{width:36px;height:36px;font-size:1.25rem}.tl small{font-size:.74rem}}
@@ -188,8 +188,8 @@ table.cmp tr.pr td{font-weight:800;background:var(--l)}
 <label><input type="checkbox" value="app"><i aria-hidden="true">📲</i><span><b>Aplicativo</b><small>a partir de R$ 2.500 + R$ 149/mês</small></span></label>
 </form>
 <div class="tot2" aria-live="polite"><div><span>Implantação</span><b id="mk-i">R$ 0</b></div><div><span>Por mês</span><b id="mk-m">R$ 0</b></div><div class="msg" id="mk-x">Marque pelo menos uma opção. 👆</div></div>
-<a class="btn" id="mk-wa" href="https://wa.me/5579996826085?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cajubyte%20e%20quero%20montar%20um%20pacote%20para%20minha%20empresa." target="_blank" rel="noopener">Enviar meu pacote no WhatsApp</a>
-<a class="det" id="mk-det" href="/monte-seu-pacote/">Ajustar detalhes (nº de PCs, extras do site) →</a>
+<a class="btn" id="mk-go" href="/monte-seu-pacote/">Continuar e personalizar →</a>
+<p class="det" id="mk-dica">Na próxima tela você ajusta tudo (nº de PCs, extras, tipo de site) e envia.</p>
 </div>
 </div></header>
 
@@ -332,14 +332,11 @@ function calc(){const m=[...f.querySelectorAll("input:checked")].map(x=>x.value)
  if(m.includes("prot")){i+=900;it.push(N.prot)}
  if(m.includes("site")){i+=690;me+=49;ap=true;it.push(N.site)}
  if(m.includes("app")){i+=2500;me+=149;ap=true;it.push(N.app)}
- const pre=ap?"a partir de ":"";
  $("mk-i").textContent=(ap&&i?"desde ":"")+brl(i);$("mk-m").textContent=(ap&&me?"desde ":"")+brl(me);
  $("mk-x").textContent=it.length?(x||"Valores estimados. O preço final é fechado na conversa."):"Marque pelo menos uma opção. 👆";
- const t=it.length?["Olá! Vim pelo site da Cajubyte e montei este pacote:","",...it.map(a=>"• "+a),"",`Estimativa: ${pre}${brl(i)} de implantação + ${brl(me)}/mês`,"","Podemos conversar?"].join("\n"):"Olá! Vim pelo site da Cajubyte e quero montar um pacote para minha empresa.";
- $("mk-wa").href="https://wa.me/5579996826085?text="+encodeURIComponent(t);
  const q=new URLSearchParams(),mc=m.filter(v=>["ti","atende","prot","plantao"].includes(v));if(mc.length)q.set("marcar",mc.join(","));if(m.includes("site"))q.set("site","unica");if(m.includes("app"))q.set("app","simples");
- $("mk-det").href="/monte-seu-pacote/"+(q.toString()?"?"+q:"");
- if(it.length>antes){$("mk-wa").classList.remove("pulse");void $("mk-wa").offsetWidth;$("mk-wa").classList.add("pulse")}antes=it.length}
+ $("mk-go").href="/monte-seu-pacote/"+(q.toString()?"?"+q+"#conteudo":"");
+ if(it.length>antes){$("mk-go").classList.remove("pulse");void $("mk-go").offsetWidth;$("mk-go").classList.add("pulse")}antes=it.length}
 f.addEventListener("change",calc);calc()})();
 </script>
 </body></html>

@@ -26,6 +26,8 @@
 .res .aviso{font-size:.8rem;opacity:.75;margin:10px 0 16px}
 .res .btn{display:block;text-align:center;width:100%;margin-top:10px}
 .res .vazio{opacity:.7;font-size:.92rem;margin:12px 0}
+.trouxe{background:linear-gradient(150deg,#FFF3EC,#FFE6DB);border:2px solid #E8542F;border-radius:18px;padding:16px 20px;margin-bottom:18px;color:#12263F}
+.trouxe b{display:block;font-size:1.05rem;margin-bottom:4px}.trouxe span{font-size:.92rem;color:#4A5A6E}
 .btn.mail{background:transparent;border:2px solid #fff;color:#fff}
 @media(max-width:900px){.mp{grid-template-columns:1fr}.res{position:static}}
 </style>
@@ -45,6 +47,7 @@
 
 <main id="conteudo"><section><div class="wrap mp">
 <form id="f" onsubmit="return false">
+<div class="trouxe" id="trouxe" hidden><b>✅ Trouxemos o que você marcou no início.</b><span id="trouxe-t">Confira abaixo, ajuste os detalhes e acrescente o que quiser. Depois é só enviar pelo WhatsApp ou e-mail no resumo.</span></div>
 
 <div class="grp"><h3>🖥️ Computadores e suporte</h3><p>Para quem quer a TI funcionando sem dor de cabeça.</p>
 <label class="op"><input type="checkbox" id="ti"><div><b>TI Tranquila</b><span>Suporte pelo WhatsApp, 1 visita/mês em Aracaju e vigia em cada PC.</span></div><em>R$ 290/mês</em></label>
@@ -158,6 +161,10 @@ $("f").addEventListener("change", atualizar);
 const q = new URLSearchParams(location.search);
 (q.get("marcar") || "").split(",").forEach(id => { if ($(id) && $(id).type === "checkbox") $(id).checked = true; });
 ["site", "app"].forEach(n => { const v = q.get(n), el = v && document.querySelector(`input[name=${n}][value="${v}"]`); if (el) el.checked = true; });
+if (q.get("marcar") || q.get("site") || q.get("app")) {
+  $("trouxe").hidden = false;
+  if (q.get("site") || q.get("app")) $("trouxe-t").textContent += " Para site e aplicativo, deixamos marcada a opção mais simples: troque se precisar de mais.";
+}
 atualizar();
 </script>
 </body></html>
